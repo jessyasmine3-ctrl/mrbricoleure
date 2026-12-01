@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mr Bricoleur — Quincaillerie à Alger Centre | Outillage, plomberie, peinture</title>
+  <meta name="description" content="Mr Bricoleur, votre quincaillerie premium à Alger Centre : outillage, plomberie, électricité, peinture et sécurité. Prix en dinars algériens, conseil d'experts et livraison dans les 58 wilayas.">
+  <meta property="og:title" content="Mr Bricoleur — Quincaillerie à Alger Centre">
+  <meta property="og:description" content="Plus de 5 000 références en stock au cœur d'Alger. Outillage, plomberie, électricité, peinture — prix en DA, livraison 58 wilayas.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero-tools.jpg">
+  <meta name="theme-color" content="#0b0c0f">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====== Sprite d'icônes SVG ====== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-roller" viewBox="0 0 24 24"><rect x="2" y="3" width="16" height="6" rx="2"/><path d="M18 6h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-8a2 2 0 0 0-2 2v1"/><rect x="8" y="15" width="4" height="7" rx="1"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18h-5"/><path d="M14 9h4l4 4v4a1 1 0 0 1-1 1h-2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5a9 9 0 0 1 18 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.7 8.7a2.43 2.43 0 0 0 3.42 0l6.58-6.58a2.43 2.43 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.11.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.9 9.88zm8.42-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.94L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#produits">Aller au catalogue</a>
+
+  <!-- ====== Barre d'annonce ====== -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <p class="topbar-item"><svg class="icon"><use href="#i-truck"/></svg> Livraison dans les 58 wilayas — 24 à 72 h</p>
+      <div class="topbar-right">
+        <p class="topbar-item"><svg class="icon"><use href="#i-clock"/></svg> Sam – Jeu : 8h00 – 19h00</p>
+        <a class="topbar-item topbar-tel" href="tel:+213555123456"><svg class="icon"><use href="#i-phone"/></svg> 0555 12 34 56</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== Navigation ====== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#accueil" class="brand" aria-label="Mr Bricoleur — accueil">
+        <span class="brand-mark"><svg class="icon"><use href="#i-wrench"/></svg></span>
+        <span class="brand-text">Mr<span class="brand-accent">Bricoleur</span><small>Quincaillerie · Alger Centre</small></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link active">Accueil</a>
+        <a href="#categories" class="nav-link">Catégories</a>
+        <a href="#produits" class="nav-link">Produits</a>
+        <a href="#apropos" class="nav-link">À propos</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Ouvrir le panier">
+          <svg class="icon"><use href="#i-cart"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg class="icon icon-menu"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== Héros ====== -->
+    <section class="hero" id="accueil">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge reveal"><svg class="icon"><use href="#i-pin"/></svg> Quincaillerie premium · Alger Centre</span>
+          <h1 class="reveal">L'outil juste,<br><span class="grad">au prix juste.</span></h1>
+          <p class="hero-sub reveal">Outillage, plomberie, électricité, peinture et sécurité : plus de <strong>5 000 références en stock</strong> au cœur d'Alger. Des prix clairs en dinars, le conseil d'experts et la livraison rapide — c'est ça, Mr Bricoleur.</p>
+          <div class="hero-cta reveal">
+            <a href="#produits" class="btn btn-primary">Découvrir le catalogue <svg class="icon"><use href="#i-right"/></svg></a>
+            <a href="#contact" class="btn btn-ghost"><svg class="icon"><use href="#i-pin"/></svg> Nous rendre visite</a>
+          </div>
+          <div class="hero-trust reveal">
+            <div class="trust-item"><span class="trust-stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><span><strong>4,9/5</strong> · +1 200 avis</span></div>
+            <span class="trust-sep"></span>
+            <div class="trust-item"><strong>15+</strong><span>années d'expérience</span></div>
+            <span class="trust-sep"></span>
+            <div class="trust-item"><strong>58</strong><span>wilayas livrées</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <figure class="hero-photo">
+            <img src="images/hero-tools.jpg" alt="Outils de quincaillerie disposés sur un plan de travail sombre" width="612" height="480">
+          </figure>
+          <figure class="hero-mini">
+            <img src="images/store.jpg" alt="Rayons du magasin Mr Bricoleur" width="975" height="1300">
+          </figure>
+          <div class="float-chip chip-price">
+            <span class="chip-label">Perceuse-visseuse 18V</span>
+            <span class="chip-value">18 900 DA</span>
+          </div>
+          <div class="float-chip chip-stock">
+            <span class="dot dot-green"></span> En stock — Alger Centre
+          </div>
+        </div>
+      </div>
+      <div class="brands" aria-label="Nos marques">
+        <div class="brands-track">
+          <span>BOSCH</span><i>◆</i><span>STANLEY</span><i>◆</i><span>MAKITA</span><i>◆</i><span>INGCO</span><i>◆</i><span>TOTAL TOOLS</span><i>◆</i><span>DEWALT</span><i>◆</i><span>CROWN</span><i>◆</i><span>OSLO</span><i>◆</i>
+          <span>BOSCH</span><i>◆</i><span>STANLEY</span><i>◆</i><span>MAKITA</span><i>◆</i><span>INGCO</span><i>◆</i><span>TOTAL TOOLS</span><i>◆</i><span>DEWALT</span><i>◆</i><span>CROWN</span><i>◆</i><span>OSLO</span><i>◆</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Services ====== -->
+    <section class="services">
+      <div class="container services-grid">
+        <article class="service-card reveal">
+          <span class="service-icon"><svg class="icon"><use href="#i-truck"/></svg></span>
+          <div><h3>Livraison 58 wilayas</h3><p>Expédition sous 24 à 72 h, suivi par téléphone.</p></div>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon"><svg class="icon"><use href="#i-card"/></svg></span>
+          <div><h3>Paiement flexible</h3><p>À la livraison, ou CIB / Edahabia en magasin.</p></div>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon"><svg class="icon"><use href="#i-headset"/></svg></span>
+          <div><h3>Conseil d'experts</h3><p>Des vendeurs artisans, pas des vendeurs de tapis.</p></div>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+          <div><h3>Garantie &amp; SAV</h3><p>Produits d'origine garantis, échange facile.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====== Catégories ====== -->
+    <section class="section categories" id="categories">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">Nos rayons</span>
+          <h2>Tout pour le chantier,<br class="br-mobile"> sous un même toit</h2>
+          <p>Six rayons spécialisés, tenus par des passionnés du bricolage.</p>
+        </header>
+        <div class="categories-grid">
+          <button class="cat-card reveal" data-cat="outillage">
+            <span class="cat-icon"><svg class="icon"><use href="#i-wrench"/></svg></span>
+            <h3>Outillage</h3><p>Perceuses, marteaux, coffrets…</p>
+            <span class="cat-count" data-count-cat="outillage"></span>
+            <span class="cat-arrow"><svg class="icon"><use href="#i-right"/></svg></span>
+          </button>
+          <button class="cat-card reveal" data-cat="peinture">
+            <span class="cat-icon"><svg class="icon"><use href="#i-roller"/></svg></span>
+            <h3>Peinture</h3><p>Rouleaux, acrylique, finitions…</p>
+            <span class="cat-count" data-count-cat="peinture"></span>
+            <span class="cat-arrow"><svg class="icon"><use href="#i-right"/></svg></span>
+          </button>
+          <button class="cat-card reveal" data-cat="plomberie">
+            <span class="cat-icon"><svg class="icon"><use href="#i-droplet"/></svg></span>
+            <h3>Plomberie</h3><p>Mitigeurs, flexibles, joints…</p>
+            <span class="cat-count" data-count-cat="plomberie"></span>
+            <span class="cat-arrow"><svg class="icon"><use href="#i-right"/></svg></span>
+          </button>
+          <button class="cat-card reveal" data-cat="electricite">
+            <span class="cat-icon"><svg class="icon"><use href="#i-zap"/></svg></span>
+            <h3>Électricité</h3><p>LED, multiprises, câbles…</p>
+            <span class="cat-count" data-count-cat="electricite"></span>
+            <span class="cat-arrow"><svg class="icon"><use href="#i-right"/></svg></span>
+          </button>
+          <button class="cat-card reveal" data-cat="securite">
+            <span class="cat-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+            <h3>Sécurité</h3><p>Gants, lunettes, protection…</p>
+            <span class="cat-count" data-count-cat="securite"></span>
+            <span class="cat-arrow"><svg class="icon"><use href="#i-right"/></svg></span>
+          </button>
+          <button class="cat-card reveal" data-cat="quincaillerie">
+            <span class="cat-icon"><svg class="icon"><use href="#i-lock"/></svg></span>
+            <h3>Quincaillerie</h3><p>Cadenas, mètres, échelles…</p>
+            <span class="cat-count" data-count-cat="quincaillerie"></span>
+            <span class="cat-arrow"><svg class="icon"><use href="#i-right"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Catalogue ====== -->
+    <section class="section catalog" id="produits">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">Le catalogue</span>
+          <h2>Nos produits, prix en dinars</h2>
+          <p>Prix TTC en dinars algériens (DA). Ajoutez au panier, commandez sur WhatsApp — on vous confirme en quelques minutes.</p>
+        </header>
+
+        <div class="catalog-toolbar reveal">
+          <label class="search-box">
+            <svg class="icon"><use href="#i-search"/></svg>
+            <input type="search" id="searchInput" placeholder="Rechercher un produit… (perceuse, mitigeur…)" aria-label="Rechercher un produit">
+          </label>
+          <div class="chips" id="chips" role="tablist" aria-label="Filtrer par catégorie">
+            <button class="chip active" data-cat="tous">Tous</button>
+            <button class="chip" data-cat="outillage">Outillage</button>
+            <button class="chip" data-cat="peinture">Peinture</button>
+            <button class="chip" data-cat="plomberie">Plomberie</button>
+            <button class="chip" data-cat="electricite">Électricité</button>
+            <button class="chip" data-cat="securite">Sécurité</button>
+            <button class="chip" data-cat="quincaillerie">Quincaillerie</button>
+          </div>
+          <label class="sort-box">
+            <span>Trier :</span>
+            <select id="sortSelect" aria-label="Trier les produits">
+              <option value="populaire">Les plus populaires</option>
+              <option value="prix-asc">Prix croissant</option>
+              <option value="prix-desc">Prix décroissant</option>
+              <option value="note">Les mieux notés</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="results-count" id="resultsCount" aria-live="polite"></p>
+        <div class="products-grid" id="productsGrid"></div>
+        <div class="no-results" id="noResults" hidden>
+          <svg class="icon"><use href="#i-search"/></svg>
+          <h3>Aucun produit trouvé</h3>
+          <p>Essayez un autre mot-clé, ou appelez-nous : nous avons sûrement la référence en magasin.</p>
+          <button class="btn btn-ghost" id="resetFilters">Réinitialiser les filtres</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Promo ====== -->
+    <section class="promo" id="promo">
+      <div class="promo-bg" aria-hidden="true"></div>
+      <div class="container promo-inner reveal">
+        <div class="promo-copy">
+          <span class="promo-badge"><svg class="icon"><use href="#i-tag"/></svg> Offre de la semaine</span>
+          <h2>−15&nbsp;% sur tout l'outillage à main</h2>
+          <p>Marteaux, scies, tournevis, coffrets… Présentez le code en magasin ou mentionnez-le dans votre commande WhatsApp. Valable jusqu'au 31 décembre 2026.</p>
+        </div>
+        <div class="promo-action">
+          <button class="promo-code" id="promoCode" aria-label="Copier le code promo BRICO15">
+            <span>BRICO15</span>
+            <svg class="icon"><use href="#i-copy"/></svg>
+          </button>
+          <span class="promo-hint">Cliquez pour copier le code</span>
+          <a href="#produits" class="btn btn-primary">J'en profite <svg class="icon"><use href="#i-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== À propos ====== -->
+    <section class="section about" id="apropos">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <figure class="about-photo-main"><img src="images/store.jpg" alt="Intérieur du magasin Mr Bricoleur à Alger Centre" loading="lazy" width="975" height="1300"></figure>
+          <figure class="about-photo-sub"><img src="images/aisle.jpg" alt="Rayon outillage électrique du magasin" loading="lazy" width="800" height="447"></figure>
+          <div class="about-exp"><strong>15+</strong><span>ans à vos côtés</span></div>
+        </div>
+        <div class="about-copy">
+          <span class="kicker reveal">La maison</span>
+          <h2 class="reveal">Une quincaillerie algérienne, une exigence premium</h2>
+          <p class="reveal">Depuis 2009, <strong>Mr Bricoleur</strong> équipe les artisans, les entreprises et les particuliers d'Alger. Notre magasin de la rue Didouche Mourad, en plein cœur d'<strong>Alger Centre</strong>, regroupe plus de 5 000 références sélectionnées parmi les plus grandes marques mondiales.</p>
+          <p class="reveal">Chaque produit est choisi — et souvent testé — par notre équipe d'anciens artisans. Ici, on vous explique la différence entre deux perceuses, on vous trouve le joint qu'il vous faut, et on vous livre sur chantier quand le temps presse.</p>
+          <ul class="about-points reveal">
+            <li><svg class="icon"><use href="#i-check"/></svg> Produits d'origine, facturés et garantis</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Prix affichés en dinars, sans surprise</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Devis gratuits pour les professionnels</li>
+          </ul>
+          <div class="counters reveal">
+            <div class="counter"><strong data-counter="15" data-suffix="+">0</strong><span>années d'expérience</span></div>
+            <div class="counter"><strong data-counter="5000" data-suffix="+">0</strong><span>références en stock</span></div>
+            <div class="counter"><strong data-counter="12000" data-suffix="+">0</strong><span>clients servis</span></div>
+            <div class="counter"><strong data-counter="58">0</strong><span>wilayas livrées</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Avis clients ====== -->
+    <section class="section testimonials">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">Ils nous font confiance</span>
+          <h2>La parole aux bricoleurs</h2>
+        </header>
+        <div class="testimonials-grid">
+          <article class="testimonial reveal">
+            <div class="t-stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+            <blockquote>« Je m'équipe chez Mr Bricoleur depuis des années. Prix corrects en dinars, conseils précis et un stock qu'on ne trouve nulle part ailleurs à Alger. »</blockquote>
+            <footer><span class="t-avatar">K</span><div><strong>Karim B.</strong><span>Entrepreneur · Bab El Oued</span></div></footer>
+          </article>
+          <article class="testimonial reveal">
+            <div class="t-stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+            <blockquote>« Commande passée sur WhatsApp le matin, livrée l'après-midi même sur chantier. Matériel d'origine, garanti, et un SAV qui répond vite. »</blockquote>
+            <footer><span class="t-avatar">A</span><div><strong>Amine T.</strong><span>Menuisier · Hydra</span></div></footer>
+          </article>
+          <article class="testimonial reveal">
+            <div class="t-stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+            <blockquote>« J'ai refait toute ma cuisine grâce à leurs conseils. Du mitigeur à la peinture, tout était en stock au magasin de Didouche Mourad. »</blockquote>
+            <footer><span class="t-avatar">S</span><div><strong>Sarah M.</strong><span>Rénovation · Alger Centre</span></div></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Contact ====== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">Contact &amp; accès</span>
+          <h2>Passez nous voir à Alger Centre</h2>
+          <p>À deux pas de la Grande Poste — appelez, écrivez ou venez directement en magasin.</p>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-infos">
+            <article class="info-card reveal">
+              <span class="info-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <div><h3>Adresse</h3><p>12, rue Didouche Mourad<br>Alger Centre, 16000 Alger — Algérie</p></div>
+            </article>
+            <article class="info-card reveal">
+              <span class="info-icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+              <div><h3>Téléphone &amp; WhatsApp</h3><p><a href="tel:+213555123456">+213 (0) 555 12 34 56</a><br><a href="tel:+21321634567">+213 (0) 21 63 45 67</a></p></div>
+            </article>
+            <article class="info-card reveal">
+              <span class="info-icon"><svg class="icon"><use href="#i-clock"/></svg></span>
+              <div><h3>Horaires</h3><p>Samedi – Jeudi : 8h00 – 19h00<br>Vendredi : fermé</p></div>
+            </article>
+            <article class="info-card reveal">
+              <span class="info-icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <div><h3>E-mail</h3><p><a href="mailto:contact@mrbricoleur.dz">contact@mrbricoleur.dz</a></p></div>
+            </article>
+            <form class="contact-form reveal" id="contactForm">
+              <h3>Une question ? Un devis ?</h3>
+              <div class="form-row">
+                <input type="text" id="cfName" placeholder="Votre nom" required aria-label="Votre nom">
+                <input type="tel" id="cfPhone" placeholder="Votre téléphone" required aria-label="Votre téléphone">
+              </div>
+              <textarea id="cfMessage" rows="3" placeholder="Votre message (produit recherché, quantité, wilaya…)" required aria-label="Votre message"></textarea>
+              <button type="submit" class="btn btn-whatsapp"><svg class="icon"><use href="#i-whatsapp"/></svg> Envoyer via WhatsApp</button>
+            </form>
+          </div>
+          <div class="contact-map reveal">
+            <iframe src="https://www.google.com/maps?q=Rue+Didouche+Mourad,+Alger+Centre,+Alg%C3%A9rie&output=embed" title="Plan d'accès — Mr Bricoleur, rue Didouche Mourad, Alger Centre" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <div class="map-card">
+              <span class="brand-mark small"><svg class="icon"><use href="#i-wrench"/></svg></span>
+              <div><strong>Mr Bricoleur</strong><span>12, rue Didouche Mourad, Alger Centre</span></div>
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=Rue+Didouche+Mourad+Alger+Centre" target="_blank" rel="noopener">Itinéraire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== Pied de page ====== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#accueil" class="brand">
+          <span class="brand-mark"><svg class="icon"><use href="#i-wrench"/></svg></span>
+          <span class="brand-text">Mr<span class="brand-accent">Bricoleur</span><small>Quincaillerie · Alger Centre</small></span>
+        </a>
+        <p>Votre quincaillerie de confiance au cœur d'Alger depuis 2009. Outillage, plomberie, électricité, peinture et sécurité — au juste prix, en dinars.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg class="icon"><use href="#i-facebook"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+          <a href="https://wa.me/213555123456" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon"><use href="#i-whatsapp"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Liens rapides">
+        <h4>Liens rapides</h4>
+        <a href="#accueil">Accueil</a>
+        <a href="#categories">Catégories</a>
+        <a href="#produits">Catalogue</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <nav class="footer-col" aria-label="Nos rayons">
+        <h4>Nos rayons</h4>
+        <a href="#produits" data-footer-cat="outillage">Outillage</a>
+        <a href="#produits" data-footer-cat="peinture">Peinture</a>
+        <a href="#produits" data-footer-cat="plomberie">Plomberie</a>
+        <a href="#produits" data-footer-cat="electricite">Électricité</a>
+        <a href="#produits" data-footer-cat="securite">Sécurité</a>
+        <a href="#produits" data-footer-cat="quincaillerie">Quincaillerie</a>
+      </nav>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p class="footer-line"><svg class="icon"><use href="#i-pin"/></svg> 12, rue Didouche Mourad,<br>Alger Centre, 16000 Alger</p>
+        <p class="footer-line"><svg class="icon"><use href="#i-phone"/></svg> <a href="tel:+213555123456">+213 (0) 555 12 34 56</a></p>
+        <p class="footer-line"><svg class="icon"><use href="#i-clock"/></svg> Sam – Jeu : 8h00 – 19h00</p>
+        <p class="footer-pay"><svg class="icon"><use href="#i-card"/></svg> Paiement à la livraison · CIB &amp; Edahabia en magasin</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Mr Bricoleur — Quincaillerie, Alger Centre. Tous droits réservés.</p>
+        <p>Prix TTC en dinars algériens (DA)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== Bouton retour en haut ====== -->
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page">
+    <svg class="icon"><use href="#i-up"/></svg>
+  </button>
+
+  <!-- ====== Panier (tiroir) ====== -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Panier" aria-hidden="true">
+    <header class="cart-head">
+      <h3><svg class="icon"><use href="#i-cart"/></svg> Votre panier <span class="cart-head-count" id="cartHeadCount"></span></h3>
+      <button class="icon-btn" id="cartClose" aria-label="Fermer le panier"><svg class="icon"><use href="#i-x"/></svg></button>
+    </header>
+    <div class="cart-body" id="cartBody"></div>
+    <footer class="cart-foot" id="cartFoot">
+      <div class="cart-total-row"><span>Sous-total</span><strong id="cartTotal">0 DA</strong></div>
+      <p class="cart-note"><svg class="icon"><use href="#i-truck"/></svg> Livraison calculée à la confirmation, selon votre wilaya.</p>
+      <a class="btn btn-whatsapp btn-block" id="whatsappOrder" href="#" target="_blank" rel="noopener"><svg class="icon"><use href="#i-whatsapp"/></svg> Commander sur WhatsApp</a>
+      <button class="btn btn-ghost btn-block btn-sm" id="clearCart"><svg class="icon"><use href="#i-trash"/></svg> Vider le panier</button>
+    </footer>
+  </aside>
+
+  <!-- ====== Aperçu produit (modale) ====== -->
+  <div class="modal" id="quickView" aria-hidden="true" role="dialog" aria-label="Détail du produit">
+    <div class="modal-card" id="quickViewCard"></div>
+  </div>
+
+  <!-- ====== Notifications ====== -->
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
