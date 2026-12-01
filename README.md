@@ -10,9 +10,9 @@ Construit en **HTML5, CSS3 et JavaScript vanilla** — aucun framework, aucune d
 - Recherche instantanée, filtres par rayon (outillage, peinture, plomberie, électricité, sécurité, quincaillerie) et tri (prix, notes, popularité)
 - Aperçu rapide produit (modale avec caractéristiques)
 - **Panier persistant** (localStorage) : quantités, suppression, sous-total en DA
-- **Commande via WhatsApp** : le panier est transformé en message pré-rempli
-- Formulaire de contact → WhatsApp, code promo copiable, compteurs animés
-- Carte Google Maps intégrée — 12, rue Didouche Mourad, Alger Centre, 16000 Alger
+- **Commande par e-mail** : le panier est transformé en e-mail pré-rempli (mailto)
+- Formulaire de contact → e-mail, code promo copiable, compteurs animés
+- Carte Google Maps intégrée — Alger Centre, 16000 Alger
 - Accessibilité : navigation clavier, ARIA, `prefers-reduced-motion`, lien d'évitement
 
 ## Structure
@@ -20,7 +20,7 @@ Construit en **HTML5, CSS3 et JavaScript vanilla** — aucun framework, aucune d
 ```
 index.html      → page unique (toutes les sections)
 css/style.css   → styles complets (variables CSS, grid, flexbox, animations)
-js/main.js      → catalogue, panier, filtres, modales, WhatsApp, animations
+js/main.js      → catalogue, panier, filtres, modales, e-mail, animations
 images/         → photos optimisées (produits + magasin)
 fonts/          → polices auto-hébergées Space Grotesk & Inter (woff2)
 favicon.svg     → icône du site
@@ -41,11 +41,11 @@ python3 -m http.server 8000 --bind 0.0.0.0
 ## Personnalisation rapide
 
 - **Produits / prix** : tableau `PRODUCTS` en haut de `js/main.js`
-- **Téléphone / WhatsApp / adresse** : objet `SHOP` en haut de `js/main.js` + sections contact/pied de page dans `index.html`
+- **E-mail / adresse** : objet `SHOP` en haut de `js/main.js` + sections contact/pied de page dans `index.html`
 - **Couleurs / polices** : variables CSS dans `:root` (`css/style.css`)
 
 ## Notes
 
 - Les prix sont fictifs mais réalistes pour le marché algérien ; à ajuster selon le stock réel.
-- Le numéro `+213 555 12 34 56` est un exemple : remplacez-le par la vraie ligne du magasin.
+- L’e-mail `contact@mrbricoleur.dz` est un exemple : remplacez-le par la vraie adresse du magasin.
 - Photos : photos réelles de produits (catalogues fabricants/distributeurs) et photos libres de droits (Pexels) — à remplacer par les photos du magasin pour la mise en production.
