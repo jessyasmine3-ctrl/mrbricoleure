@@ -725,7 +725,6 @@ input, select, textarea { font-family: inherit; font-size: 1rem; color: var(--te
   border-radius: var(--radius);
 }
 .contact-form h3 { font-family: var(--font-display); font-size: 1.05rem; }
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .contact-form input, .contact-form textarea {
   width: 100%; padding: 13px 16px;
   background: var(--bg-soft);
@@ -1039,7 +1038,6 @@ input, select, textarea { font-family: inherit; font-size: 1rem; color: var(--te
   .br-mobile { display: block; }
   .counters { grid-template-columns: repeat(2, 1fr); gap: 20px; }
   .contact-infos { grid-template-columns: 1fr; }
-  .form-row { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; gap: 30px; }
   .footer-bottom-inner { justify-content: center; text-align: center; }
   .map-card { flex-wrap: wrap; }
