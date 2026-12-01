@@ -31,14 +31,23 @@ jobs:
           enablement: true
         continue-on-error: true
 
-      - name: Vérifier l'activation de Pages
+      - name: Vérifier le mode de publication Pages
         id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ steps.configure.outcome }}" = "success" ]; then
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-          else
+          if [ "${{ steps.configure.outcome }}" != "success" ]; then
             echo "ready=false" >> "$GITHUB_OUTPUT"
-            echo "::warning title=GitHub Pages non activé::Activez Pages dans Settings → Pages → Source : GitHub Actions, puis relancez ce workflow (onglet Actions → Déployer sur GitHub Pages → Run workflow)."
+            echo "::warning title=GitHub Pages non activé::Activez Pages dans Settings → Pages, puis relancez ce workflow (onglet Actions → Déployer sur GitHub Pages → Run workflow)."
+            exit 0
+          fi
+          BUILD_TYPE=$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '.build_type' 2>/dev/null || echo "unknown")
+          echo "Mode de publication Pages : ${BUILD_TYPE}"
+          if [ "$BUILD_TYPE" = "legacy" ]; then
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Publication depuis la branche main::Pages est en mode « Deploy from a branch » : GitHub publie automatiquement le site à chaque push sur main. Rien à déployer via ce workflow."
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Préparer les fichiers du site
