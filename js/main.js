@@ -324,7 +324,7 @@ function emailOrderURL() {
     `Bonjour ${SHOP.name},\n\nJe souhaite commander :\n${lines.join("\n")}\n\n` +
     `Total articles : ${fmtDA(cartTotal())} (hors livraison)\n\n` +
     `Merci de me confirmer la disponibilité et les frais de livraison vers ma wilaya.\n\n` +
-    `Nom :\nTéléphone :\nWilaya :`;
+    `Nom :\nWilaya :`;
   return `mailto:${SHOP.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
@@ -475,10 +475,9 @@ function bindEvents() {
   $("#contactForm").addEventListener("submit", (e) => {
     e.preventDefault();
     const name = $("#cfName").value.trim();
-    const phone = $("#cfPhone").value.trim();
     const message = $("#cfMessage").value.trim();
     const subject = `Message de ${name} — ${SHOP.name}`;
-    const body = `Nom : ${name}\nTéléphone : ${phone}\n\n${message}`;
+    const body = `Nom : ${name}\n\n${message}`;
     window.location.href = `mailto:${SHOP.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     toast("Votre e-mail est prêt — merci " + name + " !", "success");
     e.target.reset();
