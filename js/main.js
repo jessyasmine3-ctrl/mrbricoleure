@@ -554,9 +554,10 @@ function bindCounters() {
       const target = parseInt(el.dataset.counter, 10);
       const suffix = el.dataset.suffix || "";
       const dur = 1600;
-      const t0 = performance.now();
+      let t0 = null;
       const step = (t) => {
-        const k = Math.min((t - t0) / dur, 1);
+        if (t0 === null) t0 = t;
+        const k = Math.max(0, Math.min((t - t0) / dur, 1));
         const eased = 1 - Math.pow(1 - k, 3);
         el.textContent = Math.round(target * eased).toLocaleString("fr-FR").replace(/\u202f/g, " ") + (k === 1 ? suffix : "");
         if (k < 1) requestAnimationFrame(step);
