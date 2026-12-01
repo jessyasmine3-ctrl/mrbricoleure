@@ -7,9 +7,8 @@
 /* ---------- Coordonnées de la boutique ---------- */
 const SHOP = {
   name: "Mr Bricoleur",
-  address: "12, rue Didouche Mourad, Alger Centre, 16000 Alger",
-  phoneDisplay: "+213 (0) 555 12 34 56",
-  whatsapp: "213555123456",
+  address: "Alger Centre, 16000 Alger, Algérie",
+  email: "contact@mrbricoleur.dz",
 };
 
 /* ---------- Catalogue (prix en dinars algériens) ---------- */
@@ -311,19 +310,22 @@ function renderCart() {
   }).join("");
 
   $("#cartTotal").textContent = fmtDA(cartTotal());
-  $("#whatsappOrder").href = whatsappOrderURL();
+  $("#emailOrder").href = emailOrderURL();
 }
 
-function whatsappOrderURL() {
+function emailOrderURL() {
   const lines = Object.entries(state.cart).map(([id, q]) => {
     const p = byId(id);
     return `• ${q} × ${p.name} — ${fmtDA(p.price * q)}`;
   });
-  const msg =
-    `Bonjour ${SHOP.name} 👋\n\nJe souhaite commander :\n${lines.join("\n")}\n\n` +
+  const n = cartCount();
+  const subject = `Commande ${SHOP.name} — ${n} article${n > 1 ? "s" : ""}`;
+  const body =
+    `Bonjour ${SHOP.name},\n\nJe souhaite commander :\n${lines.join("\n")}\n\n` +
     `Total articles : ${fmtDA(cartTotal())} (hors livraison)\n\n` +
-    `Merci de me confirmer la disponibilité et les frais de livraison vers ma wilaya.`;
-  return `https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent(msg)}`;
+    `Merci de me confirmer la disponibilité et les frais de livraison vers ma wilaya.\n\n` +
+    `Nom :\nTéléphone :\nWilaya :`;
+  return `mailto:${SHOP.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
 function openCart() {
@@ -469,15 +471,16 @@ function bindEvents() {
     }
   });
 
-  // Formulaire contact → WhatsApp
+  // Formulaire contact → e-mail
   $("#contactForm").addEventListener("submit", (e) => {
     e.preventDefault();
     const name = $("#cfName").value.trim();
     const phone = $("#cfPhone").value.trim();
     const message = $("#cfMessage").value.trim();
-    const text = `Bonjour ${SHOP.name} 👋\n\nNom : ${name}\nTéléphone : ${phone}\n\n${message}`;
-    window.open(`https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
-    toast("Message prêt dans WhatsApp — merci " + name + " !", "success");
+    const subject = `Message de ${name} — ${SHOP.name}`;
+    const body = `Nom : ${name}\nTéléphone : ${phone}\n\n${message}`;
+    window.location.href = `mailto:${SHOP.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    toast("Votre e-mail est prêt — merci " + name + " !", "success");
     e.target.reset();
   });
 
